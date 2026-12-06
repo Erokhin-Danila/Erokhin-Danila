@@ -16,6 +16,7 @@
 - Работа с Siem Wazuh
 - Работа со сканерами уязвимостей OpenVas, nmap, ScanOval и др.
 - Работа с АВЗ Kaspersky и др. альтернативные решения
+- Построение Soc
 - Power shell
 - Ассемблер
 - Работа с Arduino
